@@ -38,7 +38,7 @@ SuperFlow is also used as a checker in a number-theory project on Stepanov's met
 
 ## Papers
 
-Each entry links to the paper and says in one line why it exists. Most of these are **formal models**: they propose a mechanism and derive what follows from it. Unless an entry mentions data, it is not an empirical test.
+Papers published on SSRN and Zenodo, each with a short note on why it exists.
 
 ### Preprints on SSRN
 
@@ -54,53 +54,4 @@ Each entry links to the paper and says in one line why it exists. Most of these 
 - **Stepanov's method, [part I](https://doi.org/10.5281/zenodo.24407364) and [part II](https://doi.org/10.5281/zenodo.24557349)**\
   Number theory with a built-in check on the tool. The theorems are proved by hand, and SuperFlow had to find the same exact laws blind.
 
-### Working papers and essays
-
-**Markets and signaling**
-
-- **[Cartel or Creative Destruction?](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-22-cartel-schumpeter.pdf)**\
-  High market concentration can mean collusion or a firm that won by innovating, and concentration indices cannot tell the two apart. The paper proposes a spectral diagnostic (eigenvector asymmetry) that can.
-- **[Platform Information Laundering](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-14-platform-laundering.pdf)**\
-  Spence's signaling theory assumes observers weigh signals carefully. On platforms most observers react instantly and at almost no cost, so cheap likes end up as metrics that look like costly validation.
-- **[A Theory of Strategic LARP](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-14-strategic-larp.pdf)**\
-  Why can weak founders, applicants or projects imitate strong ones for so long? When observers can check very little, the standard result that the truth eventually comes out no longer holds.
-- **[Money or Vibe](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-05-money-or-vibe.pdf)** (essay)\
-  Bankers and artists each find the other irrational. The essay models both with a two-asset utility function and argues that the disagreement is built in, not a sign that either side is foolish.
-
-**Platforms and attention**
-
-- **[Instagram Reels Is a TikTok Echo](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-05-reels-echo.pdf)**\
-  Reels launched in the same month a US TikTok ban was threatened. The paper treats that timing as rational imitation in a Stackelberg game, in which Instagram's social graph is the only real architectural difference.
-- **[The Platform Has a Food Chain. You Are In It.](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-06-platform-food-chain.pdf)**\
-  The same roles keep appearing around every creator: sharers, haters, lurkers and drama aggregators. The paper models them as an ecosystem feeding on one attention pool.
-- **[The TikTok Peer Review](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-26-tiktok-peer-review.pdf)**\
-  Academic review is slow and sequential, while comment sections are fast and parallel. The paper asks how many substantive commenters it would take for comments to reach the depth of a review.
-- **[Why a Bad Post Doesn't Tank Your Account](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-24-post-recovery.pdf)** (essay)\
-  It addresses a common creator worry. In this model the algorithm settles its view of a single post within about 90 seconds, so a flop closes one trial and does not damage the whole account.
-- **[Tier Lists as Identity Filters](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-27-tier-list-identity.pdf)** (essay)\
-  It starts from one TikTok post where most of the replies were about the commenters' own identity, not the ranking. The essay formalizes why tier lists sort the audience more than they sort the topic.
-
-**Behavior**
-
-- **[Burnout Is Not Too Much Work](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-07-burnout-paper.pdf)** · [playground](https://hakvinv.github.io/H.Vosteen-Research-/burnout.html) · essay versions [v1](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-24-burnout.pdf), [v2](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-06-burnout-v2.pdf), [v3](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-07-burnout-v3.pdf), [v4](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-07-burnout-v4.pdf)\
-  If burnout were only too much work, rest would fix it, and often it doesn't. The model combines four mechanisms (friction, drift, hedonic decay and optimal stopping) and ends with a rule for when quitting is the rational move.
-- **[Personality Is Not Who You Are. It Is Your Cost Tensor.](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-06-cost-tensor.pdf)**\
-  Trait scores assume people behave the same everywhere, which they don't. The paper replaces them with four costs (of being wrong, ignored, categorized or rude), so that changes from one context to another become predictable.
-- **[Ghosting Isn't Cowardice. It's Math.](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-24-ghosting-math.pdf)** (essay)\
-  Ending contact is modeled as a game. Whenever staying silent costs less than replying, ghosting is the equilibrium, so the essay looks at incentives and not at character.
-- **[ADHD Is Not a Deficit. It's a Different Attractor.](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-24-adhd-attractor.pdf)** (essay)\
-  A theoretical reframing, not a clinical claim. Attention is treated as a dynamical system with several stable states, and ADHD as a different basin rather than something missing.
-- **[Why Two Bumble Filters Cut Your Pool by 80 Percent](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-24-bumble-filters.pdf)** (essay)\
-  Filters multiply instead of adding up, so the pool shrinks much faster than intuition expects.
-
-**Science**
-
-- **[Why One Methyl Group Makes a Drug 1000× Stronger](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-04-24-magic-methyl.pdf)** (essay)\
-  It explains the "magic methyl" effect in drug design using statistical mechanics. It's where my chemistry minor meets the modeling work.
-
-**Method**
-
-- **[Architecture > Population](https://hakvinv.github.io/H.Vosteen-Research-/papers/2026-05-07-research-program.pdf)**\
-  The common thread. Almost every piece above takes something usually read as character or culture and rewrites it as the equilibrium of a mechanism with a threshold. This paper states that method as a research program, including its limits.
-
-All entries, with citations and version history, are at [**H. Vosteen Research →**](https://hakvinv.github.io/H.Vosteen-Research-/)
+More working papers and essays are on [**H. Vosteen Research →**](https://hakvinv.github.io/H.Vosteen-Research-/)
